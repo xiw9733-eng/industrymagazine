@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-11-30T03:00:14.245936+00:00",
-  "date": "2026-11-30",
-  "new_items": [],
+  "generated_at": "2026-12-01T10:16:02.929033+00:00",
+  "date": "2026-12-01",
+  "new_items": [
+    {
+      "id": "6551bf016de3f26a",
+      "title": "Juvelook Clinics in KoreaComparing PDLLA Plans",
+      "url": "https://koreabeautymagazine.com/juvelook-booster-clinics-korea/",
+      "tags": [
+        "其他"
+      ],
+      "source_id": "korea_beauty_magazine",
+      "source_name": "Korea Beauty Magazine",
+      "region": "韩国",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "bac39030777da037",
+      "title": "Potenza Clinics in KoreaModes, Tips and Recovery",
+      "url": "https://koreabeautymagazine.com/potenza-microneedling-clinics-korea/",
+      "tags": [
+        "其他"
+      ],
+      "source_id": "korea_beauty_magazine",
+      "source_name": "Korea Beauty Magazine",
+      "region": "韩国",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "c50e451f9f91bb57",
+      "title": "Thermage FLX Clinics in KoreaTips, Pulses and Heat",
+      "url": "https://koreabeautymagazine.com/thermage-flx-clinics-korea/",
+      "tags": [
+        "其他"
+      ],
+      "source_id": "korea_beauty_magazine",
+      "source_name": "Korea Beauty Magazine",
+      "region": "韩国",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "3778a712771a6853",
+      "title": "Ultherapy Prime Clinics in KoreaBy Screen and Depth",
+      "url": "https://koreabeautymagazine.com/ultherapy-prime-clinics-korea/",
+      "tags": [
+        "其他"
+      ],
+      "source_id": "korea_beauty_magazine",
+      "source_name": "Korea Beauty Magazine",
+      "region": "韩国",
+      "first_seen": "2026-12-01"
+    }
+  ],
   "run_log": [
     {
       "source": "週刊粧業(日本粧業)",
@@ -21,7 +70,7 @@
       "source": "Korea Beauty Magazine",
       "method": "html_scrape",
       "fetched": 25,
-      "new": 0,
+      "new": 4,
       "error": null
     },
     {
