@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-02T17:04:39.920136+00:00",
-  "date": "2026-12-02",
-  "new_items": [
-    {
-      "id": "3823cb0bfb2c27bb",
-      "title": "Best XERF Clinics in Korea:Depth, Shots & Cooling",
-      "url": "https://koreabeautymagazine.com/best-xerf-clinics-korea/",
-      "tags": [
-        "技术"
-      ],
-      "source_id": "korea_beauty_magazine",
-      "source_name": "Korea Beauty Magazine",
-      "region": "韩国",
-      "first_seen": "2026-12-02"
-    }
-  ],
+  "generated_at": "2026-12-03T21:14:07.455737+00:00",
+  "date": "2026-12-03",
+  "new_items": [],
   "run_log": [
     {
       "source": "週刊粧業(日本粧業)",
@@ -34,7 +21,7 @@
       "source": "Korea Beauty Magazine",
       "method": "html_scrape",
       "fetched": 25,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     {
