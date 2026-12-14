@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:20:17.334406+00:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T09:44:47.832681+00:00",
+  "date": "2026-12-14",
   "new_items": [],
   "run_log": [
     {
@@ -43,7 +43,7 @@
       "method": "html_scrape",
       "fetched": 0,
       "new": 0,
-      "error": "HTTPSConnectionPool(host='www.cosmeticsdesign-asia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cosmeticsdesign-asia.com', port=443) at 0x77af9f1afd90>, 'Connection to www.cosmeticsdesign-asia.com timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='www.cosmeticsdesign-asia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cosmeticsdesign-asia.com', port=443) at 0x70f337237950>, 'Connection to www.cosmeticsdesign-asia.com timed out. (connect timeout=15)'))"
     }
   ]
 }
