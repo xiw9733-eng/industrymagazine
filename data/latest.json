@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T01:46:40.735297+00:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T04:03:14.351570+00:00",
+  "date": "2026-12-29",
   "new_items": [],
   "run_log": [
     {
@@ -20,7 +20,7 @@
     {
       "source": "Korea Beauty Magazine",
       "method": "html_scrape",
-      "fetched": 25,
+      "fetched": 0,
       "new": 0,
       "error": null
     },
